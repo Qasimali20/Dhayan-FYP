@@ -1,45 +1,45 @@
-# 🧠 DHYAN — AI-Powered Pediatric Therapy Platform
+# DHYAN — AI-Powered Pediatric Therapy Platform
 
 **DHYAN** is a full-stack web application designed to assist therapists, parents, and caregivers in delivering structured, data-driven therapy for children with developmental needs. It combines ABA-based therapy games, AI-powered speech analysis, and real-time progress tracking in a single platform.
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🎮 Therapy Games
+###  Therapy Games
 - **Multiple game types** with ABA prompt-fading (Full Model → Independent)
 - **Global child selection** — select a child once, used across all games
 - **Real-time scoring** — therapist scores each trial (success / partial / fail)
 - **Session summaries** with accuracy metrics and trial-by-trial breakdown
 
-### 🗣️ Speech Therapy Module
+###  Speech Therapy Module
 - **5 clinically distinct activities**, each targeting a different skill:
 
   | Activity | Skill Targeted |
   |----------|---------------|
-  | 🗣️ Repetition Practice | Articulation, phonology, verbal memory |
-  | 🖼️ Picture Naming | Word retrieval, expressive vocabulary |
-  | ❓ Question & Answer | Comprehension, reasoning, formulation |
-  | 📖 Story Retell | Narrative sequencing, connected speech |
-  | 🧠 Category Naming | Semantic fluency, divergent retrieval |
+  |  Repetition Practice | Articulation, phonology, verbal memory |
+  |  Picture Naming | Word retrieval, expressive vocabulary |
+  |  Question & Answer | Comprehension, reasoning, formulation |
+  |  Story Retell | Narrative sequencing, connected speech |
+  |  Category Naming | Semantic fluency, divergent retrieval |
 
 - **Voice-enabled prompts (TTS)** — prompts are spoken aloud for children using Web Speech API
 - **AI speech analysis pipeline** — automatic ASR transcription, speech metrics (WPM, pause ratio, latency), keyword matching, and AI-generated clinical feedback
 - **4-level ABA prompt hierarchy** — Full Model, Partial, Visual/Gestural, Independent
 
-### 👥 User Management
+###  User Management
 - **Role-based access control** — Admin, Therapist, Parent, Supervisor
 - **JWT authentication** with token refresh
 - **Child profiles** linked to therapists and parents
 
-### 📊 Dashboard & Progress
+###  Dashboard & Progress
 - **Session history** with detailed trial data
 - **Per-child speech progress** metrics over time
 - **Therapist notes** and scoring per trial
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -54,7 +54,7 @@
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 DHYAN-FYP/
@@ -81,7 +81,7 @@ DHYAN-FYP/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Python 3.12+
@@ -146,12 +146,12 @@ docker-compose up --build
 
 ---
 
-## 👨‍💻 Authors
+##  Authors
 
 - **Qasim Ali** — [GitHub](https://github.com/Qasimali20)
 
 ---
 
-## 📄 License
+## License
 
 This project is developed as a Final Year Project (FYP) for academic purposes.
